@@ -1,5 +1,7 @@
 # SRT-M15 实验项目
 
+> **Terra AI API** · 面向开发者的模型 API 接入平台。[访问官网](https://api.suppyjoy.top/home) · [快速接入](PROJECTS.md#terra-ai-api)
+>
 > 📂 **[查看我的 GitHub 项目中文分类目录](PROJECTS.md)**：AI模型 / AI执行器 / 执行器技术研究 / 自研模型 / 多智能体 / 手机端安卓 APP / 资源资料。
 >
 > 🤖 **[多智能体 → OpenGrokBot 源码副本](https://github.com/mkusidodohsvebdks888/Experiments/tree/main/MultiAgent/OpenGrokBot)**：已复制并固定上游 MIT 开源代码，存放在私有 Experiments 仓库。
