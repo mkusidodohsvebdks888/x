@@ -6,6 +6,22 @@
 
 🔒 表示私有仓库，只有获得授权的 GitHub 用户才能查看。点击下方的分类即可展开或折叠。
 
+
+## Terra AI API
+
+Terra 面向想把大模型接入现有工具、脚本和内部应用的开发者。通过统一的 API 地址接入，在站内管理 API Key 并查看用量。
+
+- **官网** [访问 Terra](https://api.suppyjoy.top/home)
+- **API Base URL** `https://api.suppyjoy.top/v1`
+- **快速接入** 在 Terra 后台创建自己的 API Key，再将 Base URL 和 Key 填入支持自定义 OpenAI 兼容 API 的客户端。可先调用 `GET /v1/models`，确认当前 Key 可用的模型。
+
+```bash
+curl https://api.suppyjoy.top/v1/models \
+  -H "Authorization: Bearer $TERRA_API_KEY"
+```
+
+`TERRA_API_KEY` 是你本地保存的环境变量。可用模型和计费以 Terra 控制台为准。
+
 <details open>
 <summary><b>📁 AI模型（10 个）</b></summary>
 
