@@ -2,7 +2,7 @@
 
 > **Terra AI API** 提供 OpenAI 兼容的大模型 API。你可以查看可用模型、创建 API 密钥，并按指南发起第一条请求。
 >
-> **[Terra 官网](https://api.suppyjoy.top/home)** · **[API 接入指南](https://api.suppyjoy.top/api-guide)** · [项目目录中的 Terra 介绍](PROJECTS.md#terra-ai-api)
+> **[Terra 官网](https://api.suppyjoy.top/home)** · **[API 接入指南](https://api.suppyjoy.top/api-guide)** · **[Cherry Studio 接入教程](https://api.suppyjoy.top/cherry-studio)** · [项目目录中的 Terra 介绍](PROJECTS.md#terra-ai-api)
 >
 > API Base URL `https://api.suppyjoy.top/v1`
 >
