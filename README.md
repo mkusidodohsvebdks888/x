@@ -1,6 +1,10 @@
 # SRT-M15 实验项目
 
-> **Terra AI API** · 面向开发者的模型 API 接入平台。[访问官网](https://api.suppyjoy.top/home) · [快速接入](PROJECTS.md#terra-ai-api)
+> **Terra AI API** 提供 OpenAI 兼容的大模型 API。你可以查看可用模型、创建 API 密钥，并按指南发起第一条请求。
+>
+> **[Terra 官网](https://api.suppyjoy.top/home)** · **[API 接入指南](https://api.suppyjoy.top/api-guide)** · [项目目录中的 Terra 介绍](PROJECTS.md#terra-ai-api)
+>
+> API Base URL `https://api.suppyjoy.top/v1`
 >
 > 📂 **[查看我的 GitHub 项目中文分类目录](PROJECTS.md)**：AI模型 / AI执行器 / 执行器技术研究 / 自研模型 / 多智能体 / 手机端安卓 APP / 资源资料。
 >
